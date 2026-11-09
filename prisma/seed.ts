@@ -642,6 +642,18 @@ async function main() {
       description: 'Complete Exam Kit for B.Sc. Statistics Semester 1 (Paper-I: Basic Statistics and Probability). Includes full 4-unit syllabus, unit-wise important questions (Part A & Part B), and Osmania University past/model question papers (July 2026 Code H-1206/BL, Model Papers I–III w.e.f. 2025–2026, and June/July 2022 Code D-6206).',
       uploadedById: teacher2.id,
     },
+    {
+      title: 'B.Sc. Mathematics Semester 3 — Paper-III: Differential and Vector Calculus Exam Kit',
+      subject: 'Differential and Vector Calculus',
+      program: 'BSC',
+      branch: 'Mathematics',
+      year: 2024,
+      semester: 3,
+      type: 'STUDY_GUIDE',
+      fileUrl: '/uploads/exam-papers/a528ac85-836e-48bb-a1a1-bf1c6c29d712/BSc_Mathematics_Sem3_Differential_and_Vector_Calculus_Exam_Kit.pdf',
+      description: 'Complete Syllabus & Curated Question Bank for B.Sc. Mathematics Semester 3 (Paper-III: Differential and Vector Calculus / DSC-III). Covers Unit-I Partial Differentiation, Unit-II Applications of Partial Differentiation, Unit-III Line, Surface & Volume Integrals, and Unit-IV Gradient, Divergence, Curl & Integral Theorems (Divergence & Stokes Theorems).',
+      uploadedById: teacher2.id,
+    },
     // Second Languages
     {
       title: 'Second Language Telugu (General Degree Nov 2023)',
