@@ -15,6 +15,8 @@ uploads/exam-papers/*
 !uploads/exam-papers/5bb49aca-1fb3-4c10-9466-ce2d97871541/**
 !uploads/exam-papers/a528ac85-836e-48bb-a1a1-bf1c6c29d712/
 !uploads/exam-papers/a528ac85-836e-48bb-a1a1-bf1c6c29d712/**
+!uploads/exam-papers/46d638e7-ff13-4de9-a944-739ebc55804d/
+!uploads/exam-papers/46d638e7-ff13-4de9-a944-739ebc55804d/**
 backups/*
 !backups/.gitkeep
 client/dist/
